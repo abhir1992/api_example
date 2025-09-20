@@ -3,7 +3,6 @@ import uvicorn
 
 app = FastAPI()
 
-
 @app.get("/add")
 def add(x,y):
     return float(x) + float(y)
